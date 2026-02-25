@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Wiki Search</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12">
+                <div class="d-flex justify-content-center">
+                    <div class="main-container">
+
+                        <div class="wiki-search-header">
+                            <img class="wiki-logo"
+                                src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/wiki-logo-img.png" />
+
+                            <div class="input-group mt-3">
+                                <input placeholder="Type a keyword..."
+                                    type="search"
+                                    class="form-control search-input"
+                                    id="searchInput" />
+
+                                <div class="input-group-append">
+                                    <button class="search-btn"
+                                        id="searchBtn">Search</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-none" id="spinner">
+                            <div class="d-flex justify-content-center">
+                                <div class="spinner-border text-primary"></div>
+                            </div>
+                        </div>
+
+                        <div class="search-results" id="searchResults"></div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS File -->
+    <script src="script.js"></script>
+</body>
+
+</html>
